@@ -1,0 +1,10 @@
+{
+  "project_id": "C-01",
+  "data_origin": "deterministic_simulation",
+  "batch_monod_final_X": 10.100000000001167,
+  "batch_haldane_final_X": 10.100000000000916,
+  "fed_batch_final_biomass_g": 149.80000027048015,
+  "chemostat_D_washout": 0.42452830188679247,
+  "chemostat_D_opt": 0.34293803592805056,
+  "max_productivity_g_L_h": 2.659474342685716
+}
